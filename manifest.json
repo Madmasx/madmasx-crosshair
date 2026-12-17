@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "madmasx.crosshair",
+  "name": "Crosshair Dot",
+  "version": "1.0.0",
+  "author": "madmasx",
+  "license": "MIT",
+  "description": "Click-through red-dot and reflex crosshair overlay for Warzone and FPS games on Wayland/Hyprland, with live customization and auto-game detection.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Crosshair Dot",
+    "description": "Red-dot crosshair overlay for Warzone & FPS games",
+    "category": "Gaming",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
