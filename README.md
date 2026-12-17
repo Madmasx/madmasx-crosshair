@@ -38,20 +38,14 @@ No external daemons, root privileges, or extra packages required.
 
 ## Installation
 
-### Via Omarchy CLI
+Install directly from the Omarchy CLI:
 
 ```bash
 omarchy plugin install https://github.com/Madmasx/madmasx-crosshair
 omarchy bar put madmasx.crosshair --section right
 ```
 
-### Manual
-
-```bash
-git clone https://github.com/Madmasx/madmasx-crosshair ~/.config/omarchy/plugins/madmasx.crosshair
-omarchy-shell shell rescanPlugins
-omarchy bar put madmasx.crosshair --section right
-```
+Or copy a downloaded release archive into `~/.config/omarchy/plugins/madmasx.crosshair` and run `omarchy-shell shell rescanPlugins`.
 
 ---
 
