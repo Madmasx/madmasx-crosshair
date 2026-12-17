@@ -26,6 +26,16 @@
 
 ---
 
+## Dependencies
+
+- **Omarchy 4.5 / 4.6+** (`omarchy-shell` / Quickshell, Qt 6.12)
+- **Hyprland** (`hyprctl` — used only when Auto-Game Detection or "+ Add active window" is enabled)
+- **Nerd Font** (bundled in Omarchy) for the bar reticle glyph (`󰓾`)
+
+No external daemons, root privileges, or extra packages required.
+
+---
+
 ## Installation
 
 ### Via Omarchy CLI
@@ -42,6 +52,18 @@ git clone https://github.com/Madmasx/madmasx-crosshair ~/.config/omarchy/plugins
 omarchy-shell shell rescanPlugins
 omarchy bar put madmasx.crosshair --section right
 ```
+
+---
+
+## Removal
+
+```bash
+omarchy bar remove madmasx.crosshair
+rm -rf ~/.config/omarchy/plugins/madmasx.crosshair ~/.local/state/omarchy/plugins/madmasx.crosshair
+omarchy-shell shell rescanPlugins
+```
+
+If you added global hotkeys in `~/.config/hypr/bindings.lua`, remove those lines and run `hyprctl reload`.
 
 ---
 
